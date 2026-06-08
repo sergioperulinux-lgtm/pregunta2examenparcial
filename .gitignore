@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+*.egg-info/
+# NO ignorar el modelo — debe subirse a GitHub para Render
+# Si el modelo es muy grande (>100MB) usa Git LFS
